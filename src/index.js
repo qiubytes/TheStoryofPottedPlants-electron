@@ -21,6 +21,9 @@ const createWindow = () => {
 
   // Open the DevTools.
   mainWindow.webContents.openDevTools();
+
+  //取消菜单栏
+  mainWindow.setMenu(null);
 };
 
 // This method will be called when Electron has finished
