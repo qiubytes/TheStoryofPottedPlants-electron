@@ -9,8 +9,8 @@ if (require('electron-squirrel-startup')) {
 const createWindow = () => {
   // Create the browser window.
   const mainWindow = new BrowserWindow({
-    width: 700,
-    height: 1200,
+    width: 630,
+    height: 841,
     webPreferences: {
       preload: path.join(__dirname, 'preload.js'),
     },
@@ -20,7 +20,7 @@ const createWindow = () => {
   mainWindow.loadFile(path.join(__dirname, 'web-desktop/index.html'));
 
   // Open the DevTools.
-  mainWindow.webContents.openDevTools();
+  //mainWindow.webContents.openDevTools();
 
   //取消菜单栏
   mainWindow.setMenu(null);
